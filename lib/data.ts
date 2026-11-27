@@ -89,7 +89,7 @@ export const experience: Job[] = [
   {
     role: "UI/UX Designer (Contract)",
     company: "ManGo",
-    period: "Aug 2025 – Mar 2026",
+    period: "Arp 2026 - Present",
     duration: "8 months",
     summary:
       "Designed the end-to-end mobile experience for ManGo, a large-scale, enterprise ride-hailing and travel app in the style of PickMe and Uber.",
@@ -133,7 +133,7 @@ export const projects: Project[] = [
     type: "Ride-Hailing Mobile App",
     category: "Mobile App",
     platform: "mobile",
-    period: "Aug 2025 – Mar 2026",
+    period: "Arp 2026 - Present",
     description:
       "UI/UX for a large-scale enterprise ride-hailing app, similar to PickMe and Uber, covering ride booking, live tracking, payments and trip history.",
     tools: ["Figma", "Canva Pro"],
