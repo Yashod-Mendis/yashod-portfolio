@@ -141,7 +141,7 @@ export const projects: Project[] = [
   },
   {
     name: "Wise Travels",
-    link: "https://www.figma.com/proto/2A4WdKZ6sDyjfzYb5aLG6i/Wise-Travelers?page-id=1011%3A1624&node-id=1011-1792&viewport=496%2C323%2C0.03&t=Yqm4QScmTiUVjKiq-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1011%3A1792",
+    link: "https://www.figma.com/proto/2A4WdKZ6sDyjfzYb5aLG6i/Wise-Travels?node-id=1080-1912&viewport=385%2C-301%2C0.05&t=lZe6yrmZ439Sb9Fd-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1",
     image: "/project_covers/wise.jpg",
     type: "Tour Website",
     category: "Tourism",
