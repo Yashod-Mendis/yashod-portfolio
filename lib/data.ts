@@ -194,6 +194,7 @@ export const projects: Project[] = [
   {
     name: "PetCare",
     link: "https://www.figma.com/proto/cyDGVJJk30hohyP7hQQU8j/PetCare?node-id=2001-652&p=f&viewport=342%2C-457%2C0.22&t=ArBs1F3qxSvhlBaP-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A652&page-id=0%3A1",
+    image: "/project_covers/pet.jpg",
     type: "Mobile Application",
     category: "Mobile App",
     platform: "mobile",
